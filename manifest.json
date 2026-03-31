@@ -1,0 +1,23 @@
+{
+  "name": "Super Shop – Barcode Scanner",
+  "short_name": "Super Shop",
+  "description": "Fun supermarket POS with barcode scanning",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fef9f0",
+  "theme_color": "#ff6b6b",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
